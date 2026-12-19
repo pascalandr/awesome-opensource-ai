@@ -1509,6 +1509,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Cockney](https://github.com/Kadajett/cockney) - Skill, Claude Code plugin and install script for omp, Claude Code and Codex that makes coding agents reply tersely in a Cockney voice and make the smallest correct change, with plain-English warnings for risky actions. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kadajett/cockney?style=social)
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Coding-agent skill packs and local preview studio (`npx iart-motion`) that help Claude Code, Codex, Cursor, and similar agents write, render, and verify programmatic motion graphics, data animations, and explainer videos with Remotion, GSAP, and code-drawn canvas animation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/iart-ai/motion-skills?style=social)
 
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Open-source native Rust and Rune client for OpenCode V2 across Windows, macOS, Linux, Web, Android, and iOS, featuring parallel sessions across multiple projects and Git worktrees, scheduled autonomous Missions, built-in previews, and encrypted Remote Control from a phone without open ports or a VPN. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)
+
 #### UI Components & Chat Libraries
 
 - [Assistant UI](https://github.com/assistant-ui/assistant-ui) - React/TypeScript library for building production-grade AI chat interfaces. Drop-in components for streaming messages, tool calls, and multi-modal inputs. ![GitHub stars](https://img.shields.io/github/stars/assistant-ui/assistant-ui?style=social)
